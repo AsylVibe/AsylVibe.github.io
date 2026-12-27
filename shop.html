@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/bape-mark.png">
+    <meta name="description" content="Shop the BAPE Driftwave independent streetwear concept.">
+    <title>BAPE — Shop the Drop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mouse-trail.css">
+    <script src="js/mouse-trail.js" defer></script>
+    <link rel="stylesheet" href="rack.css">
+    <script src="js/script.js" defer></script>
+    <script src="rack.js" defer></script>
+</head>
+<body>
+    <canvas class="mouse-trail" aria-hidden="true"></canvas>
+    <div class="announcement-bar">
+        <p> · NOT AN OFFICIAL BAPE WEBSITE</p>
+    </div>
+
+    <header class="site-header">
+        <a class="wordmark" href="index.html" aria-label="BAPE home"><img class="brand-mark" src="images/bape-mark.png" alt="" aria-hidden="true">BAPE</a>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a class="current-page" href="shop.html" aria-current="page">SHOP</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">ABOUT</a>
+        </nav>
+
+        <a class="header-shop-link" href="#shop-products">SHOP THE DROP <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+        <section class="rack-showcase" id="rack-showcase" aria-label="Clothing rack showcase">
+            <div class="rack-stage" tabindex="0" aria-label="Garment display. Use the left and right arrow keys to browse products; drag or swipe to change product.">
+                <button class="rack-arrow rack-arrow-previous" type="button" aria-label="Previous garment">←</button>
+                <img class="rack-garment" id="rack-garment-image" alt="" loading="lazy" draggable="false">
+                <button class="rack-arrow rack-arrow-next" type="button" aria-label="Next garment">→</button>
+            </div>
+
+            <div class="rack-details" aria-live="polite">
+                <p class="rack-counter" id="rack-counter">03 / 06</p>
+                <h2 class="rack-title" id="rack-title">Forest Green Half-Zip</h2>
+                <p class="rack-subtitle" id="rack-subtitle">Relaxed fit · Forest green</p>
+
+                <div class="rack-view-tabs" role="group" aria-label="Choose garment view">
+                    <button class="rack-view-tab rack-is-active" type="button" data-rack-view="front" aria-pressed="true">Front</button>
+                    <button class="rack-view-tab" type="button" data-rack-view="back" aria-pressed="false">Back</button>
+                </div>
+                <div class="rack-divider"></div>
+                <a class="rack-product-link" id="rack-product-link" href="shop.html#shop-products">Explore this piece in the catalog ↗</a>
+            </div>
+        </section>
+
+        <section class="section shop-page" aria-labelledby="shop-title">
+            <div class="section-heading shop-heading" data-reveal>
+                <div>
+                    <p class="eyebrow">DRIFTWAVE EDITION / SEASON 01</p>
+                    <h1 id="shop-title">SHOP THE DROP</h1>
+                </div>
+                <p class="shop-note">Street form, softened edges.<br>Find the pieces that move with you.</p>
+            </div>
+
+            <p class="audience-notice" id="audience-notice" hidden>
+                <span id="audience-label"></span>
+                <a class="text-link" href="shop.html#shop-products">VIEW ALL PIECES</a>
+            </p>
+
+            <div class="shop-toolbar">
+                <div class="filter-list" role="group" aria-label="Filter products by category">
+                    <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">ALL PIECES</button>
+                    <button class="filter-button" type="button" data-filter="t-shirts" aria-pressed="false">T-SHIRTS</button>
+                    <button class="filter-button" type="button" data-filter="hoodies" aria-pressed="false">HOODIES</button>
+                    <button class="filter-button" type="button" data-filter="pants" aria-pressed="false">PANTS</button>
+                    <button class="filter-button" type="button" data-filter="accessories" aria-pressed="false">ACCESSORIES</button>
+                </div>
+                <button class="cart-toggle" type="button" aria-expanded="false" aria-controls="cart-panel">
+                    YOUR BAG <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+                </button>
+            </div>
+
+            <aside class="cart-panel" id="cart-panel" aria-labelledby="cart-title" hidden>
+                <div class="cart-heading">
+                    <h2 id="cart-title">YOUR BAG</h2>
+                    <button class="cart-close" type="button" aria-label="Close bag">CLOSE ×</button>
+                </div>
+                <div class="cart-items" aria-live="polite">
+                    <p class="cart-empty">Your bag is empty.</p>
+                </div>
+                <div class="cart-summary">
+                    <span>TOTAL</span>
+                    <strong id="cart-total">₸0</strong>
+                </div>
+                <a class="checkout-link" href="checkout.html">CONTINUE TO PAYMENT <span aria-hidden="true">↗</span></a>
+            </aside>
+
+            <div class="product-grid shop-product-grid" id="shop-products">
+                <article class="product-card shop-product-card" data-id="baby-tee" data-audience="kids" data-category="t-shirts" data-price="42300" data-reveal>
+                    <div class="product-image-wrap">
+                        <img class="product-image-primary" src="images/arrival-4.JPG" alt="Child wearing a blue graphic T-shirt and denim shorts" loading="lazy">
+                        <img class="product-image-secondary" src="images/Kids BAPE X Regula Fit Crewneck .PNG" alt="Alternate graphic T-shirt product photo" loading="lazy">
+                        <button class="image-swap-toggle" type="button" aria-label="Show alternate product photo" aria-pressed="false">↔</button>
+                        <span class="product-label">NEW</span>
+                    </div>
+                    <div class="product-info"><h2>Baby Milo Graphic Tee</h2><p>₸42,300</p></div>
+                    <p class="product-category">GRAPHIC JERSEY / BLUE</p>
+                    <div class="catalog-product-controls">
+                        <label class="size-label">SIZE
+                            <select class="size-select" aria-label="Size for Baby Milo Graphic Tee">
+                                <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option>
+                            </select>
+                        </label>
+                        <button class="add-to-cart" type="button">ADD TO BAG</button>
+                    </div>
+                </article>
+
+                <article class="product-card shop-product-card" id="shark-zip-hoodie" data-id="cloud-hoodie" data-audience="men women" data-category="hoodies" data-price="304600" data-reveal>
+                    <div class="product-image-wrap">
+                        <img class="product-image-primary" src="images/arrival-2.JPG" alt="Model wearing a black graphic hoodie" loading="lazy">
+                        <img class="product-image-secondary" src="images/Shark black Hoodie.PNG" alt="Alternate relaxed fit hoodie product photo" loading="lazy">
+                        <button class="image-swap-toggle" type="button" aria-label="Show alternate product photo" aria-pressed="false">↔</button>
+                        <span class="product-label">NEW</span>
+                    </div>
+                    <div class="product-info"><h2><a href="product.html">Shark Zip Hoodie</a></h2><p>₸304,600</p></div>
+                    <p class="product-category">BRUSHED FLEECE / BLACK</p>
+                    <div class="catalog-product-controls">
+                        <label class="size-label">SIZE
+                            <select class="size-select" aria-label="Size for Shark Zip Hoodie">
+                                <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option>
+                            </select>
+                        </label>
+                        <button class="add-to-cart" type="button">ADD TO BAG</button>
+                    </div>
+                </article>
+
+                <article class="product-card shop-product-card" data-id="pink-track-top" data-audience="women" data-category="hoodies" data-price="245400" data-reveal>
+                    <div class="product-image-wrap">
+                        <img class="product-image-primary" src="images/arrival-1.JPG" alt="Model wearing a pink streetwear set in a car" loading="lazy">
+                        <img class="product-image-secondary" src="images/BAPE x LISA Shark Full ZIP Hoodie.PNG" alt="Alternate streetwear outerwear product photo" loading="lazy">
+                        <button class="image-swap-toggle" type="button" aria-label="Show alternate product photo" aria-pressed="false">↔</button>
+                    </div>
+                    <div class="product-info"><h2>Pink Camo Track Top</h2><p>₸245,400</p></div>
+                    <p class="product-category">CAMO / PINK</p>
+                    <div class="catalog-product-controls">
+                        <label class="size-label">SIZE
+                            <select class="size-select" aria-label="Size for Pink Camo Track Top">
+                                <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option>
+                            </select>
+                        </label>
+                        <button class="add-to-cart" type="button">ADD TO BAG</button>
+                    </div>
+                </article>
+
+                <article class="product-card shop-product-card" data-id="blue-crewneck" data-audience="kids" data-category="hoodies" data-price="93100" data-reveal>
+                    <div class="product-image-wrap">
+                        <img class="product-image-primary" src="images/arrival-3.JPG" alt="Child wearing a blue graphic sweatshirt and red cap" loading="lazy">
+                        <img class="product-image-secondary" src="images/Kids BAPE X Crewnecks.PNG" alt="Alternate fleece sweatshirt product photo" loading="lazy">
+                        <button class="image-swap-toggle" type="button" aria-label="Show alternate product photo" aria-pressed="false">↔</button>
+                    </div>
+                    <div class="product-info"><h2>Friends Graphic Crewneck</h2><p>₸93,100</p></div>
+                    <p class="product-category">FLEECE / SKY BLUE</p>
+                    <div class="catalog-product-controls">
+                        <label class="size-label">SIZE
+                            <select class="size-select" aria-label="Size for Friends Graphic Crewneck">
+                                <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option>
+                            </select>
+                        </label>
+                        <button class="add-to-cart" type="button">ADD TO BAG</button>
+                    </div>
+                </article>
+
+                <article class="product-card shop-product-card" data-id="pink-tee" data-audience="men women" data-category="t-shirts" data-price="22900" data-reveal>
+                    <div class="product-image-wrap">
+                        <img class="product-image-primary" src="images/Outfit(1).jpg" alt="Model wearing a relaxed white graphic T-shirt" loading="lazy">
+                        <img class="product-image-secondary" src="images/1-outfit.JPG" alt="Alternate blue graphic T-shirt product photo" loading="lazy">
+                        <button class="image-swap-toggle" type="button" aria-label="Show alternate product photo" aria-pressed="false">↔</button>
+                    </div>
+                    <div class="product-info"><h2>City Stamp Tee</h2><p>₸22,900</p></div>
+                    <p class="product-category">COTTON JERSEY / WHITE</p>
+                    <div class="catalog-product-controls">
+                        <label class="size-label">SIZE
+                            <select class="size-select" aria-label="Size for City Stamp Tee">
+                                <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option>
+                            </select>
+                        </label>
+                        <button class="add-to-cart" type="button">ADD TO BAG</button>
+                    </div>
+                </article>
+
+                <article class="product-card shop-product-card" data-id="utility-pants" data-audience="men women" data-category="pants" data-price="41900" data-reveal>
+                    <div class="product-image-wrap">
+                        <img class="product-image-primary" src="images/Outfit(2).jpg" alt="Relaxed utility trousers" loading="lazy">
+                        <img class="product-image-secondary" src="images/2-outfit.JPG" alt="Alternate relaxed trousers product photo" loading="lazy">
+                        <button class="image-swap-toggle" type="button" aria-label="Show alternate product photo" aria-pressed="false">↔</button>
+                    </div>
+                    <div class="product-info"><h2>Relaxed Cargo Pant</h2><p>₸41,900</p></div>
+                    <p class="product-category">UTILITY COTTON / OLIVE</p>
+                    <div class="catalog-product-controls">
+                        <label class="size-label">SIZE
+                            <select class="size-select" aria-label="Size for Relaxed Cargo Pant">
+                                <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option>
+                            </select>
+                        </label>
+                        <button class="add-to-cart" type="button">ADD TO BAG</button>
+                    </div>
+                </article>
+
+                <article class="product-card shop-product-card" data-id="wide-pants" data-audience="men women" data-category="pants" data-price="38900" data-reveal>
+                    <div class="product-image-wrap">
+                        <img class="product-image-primary" src="images/Outfit(3).jpg" alt="Model wearing a relaxed modern streetwear outfit" loading="lazy">
+                        <img class="product-image-secondary" src="images/3-outfit.JPG" alt="Alternate streetwear bottoms product photo" loading="lazy">
+                        <button class="image-swap-toggle" type="button" aria-label="Show alternate product photo" aria-pressed="false">↔</button>
+                    </div>
+                    <div class="product-info"><h2>Wide Leg Denim</h2><p>₸38,900</p></div>
+                    <p class="product-category">DENIM / WASHED BLUE</p>
+                    <div class="catalog-product-controls">
+                        <label class="size-label">SIZE
+                            <select class="size-select" aria-label="Size for Wide Leg Denim">
+                                <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option>
+                            </select>
+                        </label>
+                        <button class="add-to-cart" type="button">ADD TO BAG</button>
+                    </div>
+                </article>
+
+                <article class="product-card shop-product-card" data-id="backpack" data-audience="men women kids" data-category="accessories" data-price="140300" data-reveal>
+                    <div class="product-image-wrap">
+                        <img class="product-image-primary" src="images/backpack.bape.PNG" alt="Compact black city backpack" loading="lazy">
+                        <img class="product-image-secondary" src="images/backpack(scale.PNG" alt="Alternate black backpack product photo" loading="lazy">
+                        <button class="image-swap-toggle" type="button" aria-label="Show alternate product photo" aria-pressed="false">↔</button>
+                    </div>
+                    <div class="product-info"><h2>1st Camo Daypack</h2><p>₸140,300</p></div>
+                    <p class="product-category">DAILY CARRY / BLACK</p>
+                    <div class="catalog-product-controls">
+                        <label class="size-label">SIZE
+                            <select class="size-select" aria-label="Size for City Day Pack">
+                                <option selected>ONE SIZE</option>
+                            </select>
+                        </label>
+                        <button class="add-to-cart" type="button">ADD TO BAG</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-wordmark" href="index.html"><img class="brand-mark" src="images/bape-mark.png" alt="" aria-hidden="true">BAPE</a>
+        <p class="footer-note">NorthAmerican-Japanese streetwear.<br> BAPE®.</p>
+        <div class="social-links" aria-label="Social links">
+           <a href="https://www.instagram.com/">Instagram<img src="images/instagram-icon.png" alt="Instagram"></a>
+            &nbsp;&nbsp;
+            <a href="https://www.tiktok.com/">TikTok<img src="images/tiktok-icon.png" alt="TikTok"></a>
+        </div>
+        <p class="copyright">© 2026 BAPE CONCEPT</p>
+    </footer>
+</body>
+</html>

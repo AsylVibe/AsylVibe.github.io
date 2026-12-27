@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/bape-mark.png">
+    <meta name="description" content="Demo checkout for the BAPE Driftwave independent streetwear concept.">
+    <title>BAPE — Demo Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mouse-trail.css">
+    <script src="js/mouse-trail.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <canvas class="mouse-trail" aria-hidden="true"></canvas>
+    <div class="announcement-bar">
+        <p> · NO REAL PAYMENT</p>
+    </div>
+
+    <header class="site-header">
+        <a class="wordmark" href="index.html" aria-label="BAPE home"><img class="brand-mark" src="images/bape-mark.png" alt="" aria-hidden="true">BAPE</a>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="shop.html">SHOP</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">ABOUT</a>
+        </nav>
+
+        <a class="header-shop-link" href="shop.html">BACK TO SHOP <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main class="checkout-page">
+        <div class="checkout-intro" data-reveal>
+            <p class="eyebrow">DRIFTWAVE EDITION / DEMO 01</p>
+            <h1>PAYMENT METHOD</h1>
+            <p>This is a visual checkout demo</p>
+        </div>
+
+        <nav class="checkout-progress" aria-label="Checkout progress">
+            <span class="step-complete">01 <span>YOUR BAG</span></span>
+            <span class="step-line"></span>
+            <span class="step-complete">02 <span>DELIVERY</span></span>
+            <span class="step-line"></span>
+            <span class="step-current" aria-current="step">03 <span>PAYMENT</span></span>
+        </nav>
+
+        <div class="checkout-layout">
+            <section class="checkout-order" aria-labelledby="order-title">
+                <div class="demo-card">
+                    <img src="images/kaspi-card.jpg" alt="Kaspi Gold Mastercard card illustration">
+                    <div class="card-preview-number" id="preview-card-number">•••• •••• •••• ••••</div>
+                    <div class="card-preview-details">
+                        <div class="card-preview-field">
+                            <span>CARDHOLDER</span>
+                            <strong id="preview-cardholder">CARDHOLDER</strong>
+                        </div>
+                        <div class="card-preview-field">
+                            <span>VALID THRU</span>
+                            <strong id="preview-card-expiry">MM/YY</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-summary-card">
+                    <h2 id="order-title">YOUR ORDER</h2>
+                    <div class="checkout-items" id="checkout-items" aria-live="polite">
+                        <p class="checkout-empty">Your demo bag is empty.</p>
+                    </div>
+                    <div class="checkout-costs">
+                        <p><span>SUBTOTAL</span><strong id="checkout-subtotal">₸0</strong></p>
+                        <p><span>DELIVERY</span><strong>FREE</strong></p>
+                        <p class="checkout-grand-total"><span>TOTAL</span><strong id="checkout-total">₸0</strong></p>
+                    </div>
+                </div>
+                <a class="back-to-shop" href="shop.html">← CONTINUE SHOPPING</a>
+            </section>
+
+            <section class="payment-panel" aria-labelledby="payment-title">
+                <p class="eyebrow">DEMO CHECKOUT</p>
+                <h2 id="payment-title">PAYMENT DETAILS</h2>
+                <p class="payment-help">Use the sample details shown below. Do not enter real card information.</p>
+
+                <div class="payment-field">
+                    <label for="cardholder">CARDHOLDER NAME</label>
+                    <input id="cardholder" type="text" placeholder="CARDHOLDER NAME" autocomplete="off">
+                </div>
+
+                <div class="payment-field">
+                    <label for="card-number">CARD NUMBER</label>
+                    <input id="card-number" type="text" placeholder="4242 4242 4242 4242" inputmode="numeric" autocomplete="off">
+                </div>
+
+                <div class="payment-field-row">
+                    <div class="payment-field">
+                        <label for="card-expiry">EXPIRY DATE</label>
+                        <input id="card-expiry" type="text" placeholder="12/12" autocomplete="off">
+                    </div>
+                    <div class="payment-field">
+                        <label for="card-cvc">CVC</label>
+                        <input id="card-cvc" type="text" placeholder="123" inputmode="numeric" autocomplete="off">
+                    </div>
+                </div>
+
+                <button class="demo-pay-button" id="simulate-payment" type="button">SIMULATE PAYMENT <span aria-hidden="true">→</span></button>
+                <p class="demo-disclaimer">Demo only. No payment is processed and card details are not saved.</p>
+                <p class="payment-status" id="payment-status" role="status" aria-live="polite"></p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-wordmark" href="index.html"><img class="brand-mark" src="images/bape-mark.png" alt="" aria-hidden="true">BAPE</a>
+        <p class="footer-note">An independent streetwear study.<br>Not affiliated with BAPE®.</p>
+        <div class="social-links" aria-label="Social links">
+            <a href="https://www.instagram.com/">Instagram<img src="images/instagram-icon.png" alt="Instagram"></a>
+            &nbsp;&nbsp;
+            <a href="https://www.tiktok.com/">TikTok<img src="images/tiktok-icon.png" alt="TikTok"></a>
+        </div>
+        <p class="copyright">© 2026 BAPE CONCEPT</p>
+    </footer>
+</body>
+</html>
